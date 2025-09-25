@@ -1,0 +1,94 @@
+{
+    "group": {
+        "desc": "DER Control",
+        "label": "DERCtl",
+        "name": "DERCtl",
+        "points": [
+            {
+                "desc": "DER control model ID.",
+                "name": "ID",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": []
+            },
+            {
+                "desc": "DER control model length.",
+                "name": "L",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": []
+            },
+            {
+                "desc": "DER control mode. Enumeration.",
+                "name": "LocRemCtl",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": []
+            },
+            {
+                "desc": "Value is incremented every second by the DER with periodic resets to zero.",
+                "name": "DERHb",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": []
+            },
+            {
+                "desc": "Value is incremented every second by the controller with periodic resets to zero.",
+                "name": "ControllerHb",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "desc": "Used to reset any latched alarms. 1 = Reset.",
+                "name": "AlarmReset",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "desc": "Commands to PCS. Enumerated value.",
+                "name": "OpCtl",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            }
+        ],
+        "type": "group"
+    },
+    "id": 715
+}

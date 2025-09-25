@@ -1,0 +1,177 @@
+{
+    "group": {
+        "desc": "Include this model for a simple IPv4 network stack",
+        "label": "Simple IP Network",
+        "name": "model_16",
+        "points": [
+            {
+                "desc": "Model identifier",
+                "name": "ID",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": []
+            },
+            {
+                "desc": "Model length",
+                "name": "L",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": []
+            },
+            {
+                "desc": "Interface name.  (8 chars)",
+                "name": "Nam",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "desc": "Enumerated value.  Force IPv4 configuration method",
+                "name": "Cfg",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": []
+            },
+            {
+                "desc": "Bitmask value Configure use of services",
+                "name": "Ctl",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "desc": "IP address",
+                "name": "Addr",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "desc": "Netmask",
+                "name": "Msk",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "desc": "Gateway IP address",
+                "name": "Gw",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "desc": "32 bit IP address of DNS server",
+                "name": "DNS1",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "desc": "32 bit IP address of DNS server",
+                "name": "DNS2",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "desc": "IEEE MAC address of this interface",
+                "name": "MAC",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": []
+            },
+            {
+                "desc": "Bitmask value.  Link control flags",
+                "name": "LnkCtl",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Pad",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": []
+            }
+        ],
+        "type": "group"
+    },
+    "id": 16
+}

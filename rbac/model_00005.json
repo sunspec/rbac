@@ -1,0 +1,1108 @@
+{
+    "group": {
+        "desc": "Include a digital signature along with the control data",
+        "groups": [
+            {
+                "count": 0,
+                "name": "repeating",
+                "points": [
+                    {
+                        "desc": "Digital Signature",
+                        "name": "DS",
+                        "read_roles": [
+                            "ReadOnlySunSpec",
+                            "GridServiceSunSpec",
+                            "NetworkAdministratorSunSpec",
+                            "SuperAdministratorSpec"
+                        ],
+                        "write_roles": [
+                            "SuperAdministratorSpec"
+                        ]
+                    }
+                ],
+                "type": "group"
+            }
+        ],
+        "label": "Secure Write Request",
+        "name": "model_5",
+        "points": [
+            {
+                "desc": "Model identifier",
+                "name": "ID",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": []
+            },
+            {
+                "desc": "Model length",
+                "name": "L",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": []
+            },
+            {
+                "desc": "Number of (offset, value) pairs being written",
+                "name": "X",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "desc": "Offset of control register to write value to",
+                "name": "Off1",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "desc": "Value to write to control register at offset",
+                "name": "Val1",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off2",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val2",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off3",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val3",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off4",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val4",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off5",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val5",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off6",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val6",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off7",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val7",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off8",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val8",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off9",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val9",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off10",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val10",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off11",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val11",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off12",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val12",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off13",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val13",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off14",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val14",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off15",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val15",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off16",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val16",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off17",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val17",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off18",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val18",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off19",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val19",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off20",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val20",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off21",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val21",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off22",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val22",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off23",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val23",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off24",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val24",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off25",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val25",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off26",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val26",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off27",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val27",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off28",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val28",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off29",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val29",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off30",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val30",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off31",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val31",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off32",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val32",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off33",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val33",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off34",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val34",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off35",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val35",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off36",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val36",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off37",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val37",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off38",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val38",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off39",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val39",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Off40",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "name": "Val40",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "desc": "Timestamp value is the number of seconds since January 1, 2000",
+                "name": "Ts",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "desc": "Millisecond counter 0-999",
+                "name": "Ms",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "desc": "Sequence number of request",
+                "name": "Seq",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "desc": "Signing key used 0-5",
+                "name": "Role",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "desc": "Algorithm used to compute the digital signature",
+                "name": "Alg",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "desc": "Number of registers comprising the digital signature.",
+                "name": "N",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "SuperAdministratorSpec"
+                ]
+            }
+        ],
+        "type": "group"
+    },
+    "id": 5
+}

@@ -1,0 +1,103 @@
+{
+    "group": {
+        "desc": "Include this model to support a cellular interface link",
+        "label": "Cellular Link",
+        "name": "model_18",
+        "points": [
+            {
+                "desc": "Model identifier",
+                "name": "ID",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": []
+            },
+            {
+                "desc": "Model length",
+                "name": "L",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": []
+            },
+            {
+                "desc": "Interface name",
+                "name": "Nam",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "desc": "International Mobile Equipment Identifier for the interface",
+                "name": "IMEI",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "desc": "Access Point Name for the interface",
+                "name": "APN",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "desc": "Phone number for the interface",
+                "name": "Num",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ]
+            },
+            {
+                "desc": "Personal Identification Number for the interface",
+                "name": "Pin",
+                "read_roles": [
+                    "ReadOnlySunSpec",
+                    "GridServiceSunSpec",
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ],
+                "write_roles": [
+                    "NetworkAdministratorSunSpec",
+                    "SuperAdministratorSpec"
+                ]
+            }
+        ],
+        "type": "group"
+    },
+    "id": 18
+}
